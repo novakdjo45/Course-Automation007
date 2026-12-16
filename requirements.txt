@@ -1,0 +1,7 @@
+playwright>=1.50.0
+google-genai>=1.0.0
+openai>=1.60.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+rich>=13.9.0
+pynput>=1.7.7

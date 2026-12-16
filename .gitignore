@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+automator.log
+progress.json
+manual_labs_todo.txt
+.pytest_cache/
